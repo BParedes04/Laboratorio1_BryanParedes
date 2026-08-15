@@ -1,0 +1,14 @@
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\ControlCalificacionesBP\ControlCalificacionesBP\bin\Debug\net10.0\ControlCalificacionesBP.exe
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\ControlCalificacionesBP\ControlCalificacionesBP\bin\Debug\net10.0\ControlCalificacionesBP.deps.json
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\ControlCalificacionesBP\ControlCalificacionesBP\bin\Debug\net10.0\ControlCalificacionesBP.runtimeconfig.json
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\ControlCalificacionesBP\ControlCalificacionesBP\bin\Debug\net10.0\ControlCalificacionesBP.dll
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\ControlCalificacionesBP\ControlCalificacionesBP\bin\Debug\net10.0\ControlCalificacionesBP.pdb
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\ControlCalificacionesBP\ControlCalificacionesBP\obj\Debug\net10.0\ControlCalificacionesBP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\ControlCalificacionesBP\ControlCalificacionesBP\obj\Debug\net10.0\ControlCalificacionesBP.AssemblyInfoInputs.cache
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\ControlCalificacionesBP\ControlCalificacionesBP\obj\Debug\net10.0\ControlCalificacionesBP.AssemblyInfo.cs
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\ControlCalificacionesBP\ControlCalificacionesBP\obj\Debug\net10.0\ControlCalificacionesBP.csproj.CoreCompileInputs.cache
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\ControlCalificacionesBP\ControlCalificacionesBP\obj\Debug\net10.0\ControlCalificacionesBP.dll
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\ControlCalificacionesBP\ControlCalificacionesBP\obj\Debug\net10.0\refint\ControlCalificacionesBP.dll
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\ControlCalificacionesBP\ControlCalificacionesBP\obj\Debug\net10.0\ControlCalificacionesBP.pdb
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\ControlCalificacionesBP\ControlCalificacionesBP\obj\Debug\net10.0\ControlCalificacionesBP.genruntimeconfig.cache
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\ControlCalificacionesBP\ControlCalificacionesBP\obj\Debug\net10.0\ref\ControlCalificacionesBP.dll

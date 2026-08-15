@@ -1,0 +1,28 @@
+C:\Users\Bryan Paredes\source\repos\CajeroBP\CajeroBP\bin\Debug\net10.0\CajeroBP.exe
+C:\Users\Bryan Paredes\source\repos\CajeroBP\CajeroBP\bin\Debug\net10.0\CajeroBP.deps.json
+C:\Users\Bryan Paredes\source\repos\CajeroBP\CajeroBP\bin\Debug\net10.0\CajeroBP.runtimeconfig.json
+C:\Users\Bryan Paredes\source\repos\CajeroBP\CajeroBP\bin\Debug\net10.0\CajeroBP.dll
+C:\Users\Bryan Paredes\source\repos\CajeroBP\CajeroBP\bin\Debug\net10.0\CajeroBP.pdb
+C:\Users\Bryan Paredes\source\repos\CajeroBP\CajeroBP\obj\Debug\net10.0\CajeroBP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bryan Paredes\source\repos\CajeroBP\CajeroBP\obj\Debug\net10.0\CajeroBP.AssemblyInfoInputs.cache
+C:\Users\Bryan Paredes\source\repos\CajeroBP\CajeroBP\obj\Debug\net10.0\CajeroBP.AssemblyInfo.cs
+C:\Users\Bryan Paredes\source\repos\CajeroBP\CajeroBP\obj\Debug\net10.0\CajeroBP.csproj.CoreCompileInputs.cache
+C:\Users\Bryan Paredes\source\repos\CajeroBP\CajeroBP\obj\Debug\net10.0\CajeroBP.dll
+C:\Users\Bryan Paredes\source\repos\CajeroBP\CajeroBP\obj\Debug\net10.0\refint\CajeroBP.dll
+C:\Users\Bryan Paredes\source\repos\CajeroBP\CajeroBP\obj\Debug\net10.0\CajeroBP.pdb
+C:\Users\Bryan Paredes\source\repos\CajeroBP\CajeroBP\obj\Debug\net10.0\CajeroBP.genruntimeconfig.cache
+C:\Users\Bryan Paredes\source\repos\CajeroBP\CajeroBP\obj\Debug\net10.0\ref\CajeroBP.dll
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CajeroBP\CajeroBP\bin\Debug\net10.0\CajeroBP.exe
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CajeroBP\CajeroBP\bin\Debug\net10.0\CajeroBP.deps.json
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CajeroBP\CajeroBP\bin\Debug\net10.0\CajeroBP.runtimeconfig.json
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CajeroBP\CajeroBP\bin\Debug\net10.0\CajeroBP.dll
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CajeroBP\CajeroBP\bin\Debug\net10.0\CajeroBP.pdb
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CajeroBP\CajeroBP\obj\Debug\net10.0\CajeroBP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CajeroBP\CajeroBP\obj\Debug\net10.0\CajeroBP.AssemblyInfoInputs.cache
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CajeroBP\CajeroBP\obj\Debug\net10.0\CajeroBP.AssemblyInfo.cs
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CajeroBP\CajeroBP\obj\Debug\net10.0\CajeroBP.csproj.CoreCompileInputs.cache
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CajeroBP\CajeroBP\obj\Debug\net10.0\CajeroBP.dll
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CajeroBP\CajeroBP\obj\Debug\net10.0\refint\CajeroBP.dll
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CajeroBP\CajeroBP\obj\Debug\net10.0\CajeroBP.pdb
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CajeroBP\CajeroBP\obj\Debug\net10.0\CajeroBP.genruntimeconfig.cache
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CajeroBP\CajeroBP\obj\Debug\net10.0\ref\CajeroBP.dll

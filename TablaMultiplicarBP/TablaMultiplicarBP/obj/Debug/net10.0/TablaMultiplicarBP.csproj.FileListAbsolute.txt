@@ -1,0 +1,14 @@
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\TablaMultiplicarBP\TablaMultiplicarBP\bin\Debug\net10.0\TablaMultiplicarBP.exe
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\TablaMultiplicarBP\TablaMultiplicarBP\bin\Debug\net10.0\TablaMultiplicarBP.deps.json
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\TablaMultiplicarBP\TablaMultiplicarBP\bin\Debug\net10.0\TablaMultiplicarBP.runtimeconfig.json
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\TablaMultiplicarBP\TablaMultiplicarBP\bin\Debug\net10.0\TablaMultiplicarBP.dll
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\TablaMultiplicarBP\TablaMultiplicarBP\bin\Debug\net10.0\TablaMultiplicarBP.pdb
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\TablaMultiplicarBP\TablaMultiplicarBP\obj\Debug\net10.0\TablaMultiplicarBP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\TablaMultiplicarBP\TablaMultiplicarBP\obj\Debug\net10.0\TablaMultiplicarBP.AssemblyInfoInputs.cache
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\TablaMultiplicarBP\TablaMultiplicarBP\obj\Debug\net10.0\TablaMultiplicarBP.AssemblyInfo.cs
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\TablaMultiplicarBP\TablaMultiplicarBP\obj\Debug\net10.0\TablaMultiplicarBP.csproj.CoreCompileInputs.cache
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\TablaMultiplicarBP\TablaMultiplicarBP\obj\Debug\net10.0\TablaMultiplicarBP.dll
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\TablaMultiplicarBP\TablaMultiplicarBP\obj\Debug\net10.0\refint\TablaMultiplicarBP.dll
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\TablaMultiplicarBP\TablaMultiplicarBP\obj\Debug\net10.0\TablaMultiplicarBP.pdb
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\TablaMultiplicarBP\TablaMultiplicarBP\obj\Debug\net10.0\TablaMultiplicarBP.genruntimeconfig.cache
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\TablaMultiplicarBP\TablaMultiplicarBP\obj\Debug\net10.0\ref\TablaMultiplicarBP.dll

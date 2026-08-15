@@ -1,0 +1,28 @@
+C:\Users\Bryan Paredes\source\repos\CalculadoraBP\CalculadoraBP\bin\Debug\net10.0\CalculadoraBP.exe
+C:\Users\Bryan Paredes\source\repos\CalculadoraBP\CalculadoraBP\bin\Debug\net10.0\CalculadoraBP.deps.json
+C:\Users\Bryan Paredes\source\repos\CalculadoraBP\CalculadoraBP\bin\Debug\net10.0\CalculadoraBP.runtimeconfig.json
+C:\Users\Bryan Paredes\source\repos\CalculadoraBP\CalculadoraBP\bin\Debug\net10.0\CalculadoraBP.dll
+C:\Users\Bryan Paredes\source\repos\CalculadoraBP\CalculadoraBP\bin\Debug\net10.0\CalculadoraBP.pdb
+C:\Users\Bryan Paredes\source\repos\CalculadoraBP\CalculadoraBP\obj\Debug\net10.0\CalculadoraBP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bryan Paredes\source\repos\CalculadoraBP\CalculadoraBP\obj\Debug\net10.0\CalculadoraBP.AssemblyInfoInputs.cache
+C:\Users\Bryan Paredes\source\repos\CalculadoraBP\CalculadoraBP\obj\Debug\net10.0\CalculadoraBP.AssemblyInfo.cs
+C:\Users\Bryan Paredes\source\repos\CalculadoraBP\CalculadoraBP\obj\Debug\net10.0\CalculadoraBP.csproj.CoreCompileInputs.cache
+C:\Users\Bryan Paredes\source\repos\CalculadoraBP\CalculadoraBP\obj\Debug\net10.0\CalculadoraBP.dll
+C:\Users\Bryan Paredes\source\repos\CalculadoraBP\CalculadoraBP\obj\Debug\net10.0\refint\CalculadoraBP.dll
+C:\Users\Bryan Paredes\source\repos\CalculadoraBP\CalculadoraBP\obj\Debug\net10.0\CalculadoraBP.pdb
+C:\Users\Bryan Paredes\source\repos\CalculadoraBP\CalculadoraBP\obj\Debug\net10.0\CalculadoraBP.genruntimeconfig.cache
+C:\Users\Bryan Paredes\source\repos\CalculadoraBP\CalculadoraBP\obj\Debug\net10.0\ref\CalculadoraBP.dll
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CalculadoraBP\CalculadoraBP\bin\Debug\net10.0\CalculadoraBP.exe
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CalculadoraBP\CalculadoraBP\bin\Debug\net10.0\CalculadoraBP.deps.json
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CalculadoraBP\CalculadoraBP\bin\Debug\net10.0\CalculadoraBP.runtimeconfig.json
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CalculadoraBP\CalculadoraBP\bin\Debug\net10.0\CalculadoraBP.dll
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CalculadoraBP\CalculadoraBP\bin\Debug\net10.0\CalculadoraBP.pdb
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CalculadoraBP\CalculadoraBP\obj\Debug\net10.0\CalculadoraBP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CalculadoraBP\CalculadoraBP\obj\Debug\net10.0\CalculadoraBP.AssemblyInfoInputs.cache
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CalculadoraBP\CalculadoraBP\obj\Debug\net10.0\CalculadoraBP.AssemblyInfo.cs
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CalculadoraBP\CalculadoraBP\obj\Debug\net10.0\CalculadoraBP.csproj.CoreCompileInputs.cache
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CalculadoraBP\CalculadoraBP\obj\Debug\net10.0\CalculadoraBP.dll
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CalculadoraBP\CalculadoraBP\obj\Debug\net10.0\refint\CalculadoraBP.dll
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CalculadoraBP\CalculadoraBP\obj\Debug\net10.0\CalculadoraBP.pdb
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CalculadoraBP\CalculadoraBP\obj\Debug\net10.0\CalculadoraBP.genruntimeconfig.cache
+C:\Users\Bryan Paredes\Desktop\2do semestre\Algoritmos II\Repositorio Bryan Paredes\CalculadoraBP\CalculadoraBP\obj\Debug\net10.0\ref\CalculadoraBP.dll
